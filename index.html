@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omnifood — Never cook again!</title>
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="Css/style.css">
+  
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light custom-navbar fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      <img src="img/omnifood-logo.png" width="150" alt="">
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNav"
+      aria-controls="mainNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <ul class="navbar-nav align-items-lg-center gap-lg-4">
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">How it works</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">Meals</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">Testimonials</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">Pricing</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-warning px-4 ms-lg-3 rounded-3">
+            Try for free
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<main>
+<section class="hero-section cards">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Content -->
+      <div class="col-lg-6 left-content  ">
+        <h1 class="hero-title ">
+          A healthy meal delivered to your door, every single day
+        </h1>
+
+        <p class="hero-text">
+          The smart 365-days-per-year food subscription that will <br> make you eat healthy again.
+          Tailored to your personal tastes <br> and nutritional needs.
+        </p>
+
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#" class="btn btn-orange">Start eating well</a>
+          <a href="#" class="btn btn-light-custom">Learn more ↓</a>
+        </div>
+
+        <div class="customers">
+          <div class="d-flex">
+            <img src="https://i.pravatar.cc/100?img=1">
+            <img src="https://i.pravatar.cc/100?img=2">
+            <img src="https://i.pravatar.cc/100?img=3">
+            <img src="https://i.pravatar.cc/100?img=4">
+          </div>
+          <p class="mb-0">
+            <span>250,000+</span> meals delivered last year!
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Images -->
+<div class="col-lg-6 mt-5 mt-lg-0">
+  <img src="img/hero.webp"
+      class="img-fluid" alt="Healthy food">
+</div>
+  </div>
+</section>
+<!-- /////////////////////////////////////////////// -->
+<section class="section-featured">
+  <div class="container text-center">
+    <h2 class="heading-featured-in">As featured in</h2>
+
+    <div class="logos">
+      <img src="img/techcrunch.png" alt="">
+      <img src="img/business-insider.png" alt="">
+      <img src="img/the-new-york-times.png" alt="">
+      <img src="img/forbes (1).png" alt="">
+      <img src="img/usa-today (1).png" alt="">
+    </div>
+  </div>
+</section>
+<!-- / -->
+<section class="app container mt-5 mb-5 cards">
+  
+  <div class="title  mb-5">
+    <p class="text-warning fw-bold">How it works</p>
+    <h2 class="fs-1 fw-bold text-dark">
+      Your daily dose of health in 3 simple steps
+    </h2>
+  </div>
+
+  <div class="row align-items-center app">
+    
+    <!-- Text -->
+    <div class="col-md-6">
+      <p class="display-1 text-black-50 fw-bold num">01</p>
+      <h3 class="fw-bold text-dark heading">Tell us what you like (and what not)</h3>
+      <p class="text-muted pragraf">Never again waste time thinking about what to eat! Omnifood AI will create a 100% personalized weekly meal plan just for you. It makes sure you get all the nutrients and vitamins you need, no matter what diet you follow!
+      </p>
+    </div>
+
+    <!-- Image -->
+    <div class="col-md-6 text-center mt-5 img-app">
+      <img src="img/app-screen-1.png" class="img-fluid" style="max-height: 450px;">
+    </div>
+
+    <!-- Image -->
+    <div class="col-md-6 text-center mt-5 img-app">
+      <img src="img/app-screen-2.png" class="img-fluid" style="max-height: 450px;">
+    </div>
+
+    <!-- Text -->
+    <div class="col-md-6">
+      <p class="display-1 text-black-50 fw-bold num">02</p>
+      <h3 class="fw-bold text-dark heading">Approve your weekly meal plan</h3>
+      <p class="text-muted pragraf">Once per week, approve the meal plan generated for you by Omnifood AI. You can change ingredients, swap entire meals, or even add your own recipes.
+      </p>
+    </div>
+
+      
+    <!-- Text -->
+    <div class="col-md-6">
+      <p class="display-1 text-black-50 fw-bold num">03</p>
+      <h3 class="fw-bold text-dark heading">Receive meals at convenient time</h3>
+      <p class="text-muted pragraf">Best chefs in town will cook your selected meal every day, and we will deliver it to your door whenever works best for you. You can change delivery schedule and address daily!
+      </p>
+    </div>
+
+    <!-- Image -->
+    <div class="col-md-6 text-center mt-5 img-app">
+      <img src="img/app-screen-3.png" class="img-fluid" style="max-height: 450px;">
+    </div>
+  </div>
+</section>
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- -->
+
+<section class="meals-section py-5">
+  <div class="container">
+    <!-- Title -->
+  <div class="title text-center  mb-5">
+    <p class="text-warning fw-bold">Meals</p>
+    <h2 class="fs-1  text-dark">Omnifood AI chooses from 5,000+ recipes
+    </h2>
+  </div>
+    <div class="row  align-items-start cards">
+
+      <!-- Card 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="meal-card">
+          <img src="img/meal-1.jpg" alt="">
+
+          <div class="meal-content">
+            <span class="tag tag--vegetarian">Vegetarian</span>
+
+            <h3 class="meal-title">Japanese Gyozas</h3>
+
+            <ul class="meal-attributes">
+              <li>
+                <i class="bi bi-fire"></i>
+                <span><strong>650</strong> calories</span>
+              </li>
+              <li>
+  <svg xmlns="http://www.w3.org/2000/svg" 
+  class="ionicon s-ion-icon" viewBox="0 0 512 512">
+  <path d="M57.49 47.74l368.43 368.43a37.28 37.28 0 010 52.72h0a37.29 37.29 0 01-52.72 0l-90-91.55a32 32 0 01-9.2-22.43v-5.53a32 32 0 00-9.52-22.78l-11.62-10.73a32 32 0 00-29.8-7.44h0a48.53 48.53 0 01-46.56-12.63l-85.43-85.44C40.39 159.68 21.74 83.15 57.49 47.74z" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"></path><path d="M400 32l-77.25 77.25A64 64 0 00304 154.51v14.86a16 16 0 01-4.69 11.32L288 192M320 224l11.31-11.31a16 16 0 0111.32-4.69h14.86a64 64 0 0045.26-18.75L480 112M440 72l-80 80M200 368l-99.72 100.28a40 40 0 01-56.56 0h0a40 40 0 010-56.56L128 328" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"></path></svg>
+                  <span>NutriScore ® <strong>74</strong></span>
+              </li>
+              <li>
+                <i class="bi bi-star"></i>
+                <span><strong>4.9</strong> rating (537)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="meal-card">
+          <img src="img/meal-2.jpg" alt="">
+
+          <div class="meal-content">
+            <div class="tags">
+              <span class="tag tag--vegan">Vegan</span>
+              <span class="tag tag--paleo">Paleo</span>
+            </div>
+
+            <h3 class="meal-title">Avocado Salad</h3>
+
+            <ul class="meal-attributes">
+              <li>
+                <i class="bi bi-fire"></i>
+                <span><strong>400</strong> calories</span>
+              </li>
+              <li class="meal-attribute">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                class="ionicon s-ion-icon" viewBox="0 0 512 512">
+                <path d="M57.49 47.74l368.43 368.43a37.28 37.28 0 010 52.72h0a37.29 37.29 0 01-52.72 0l-90-91.55a32 32 0 01-9.2-22.43v-5.53a32 32 0 00-9.52-22.78l-11.62-10.73a32 32 0 00-29.8-7.44h0a48.53 48.53 0 01-46.56-12.63l-85.43-85.44C40.39 159.68 21.74 83.15 57.49 47.74z" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"></path><path d="M400 32l-77.25 77.25A64 64 0 00304 154.51v14.86a16 16 0 01-4.69 11.32L288 192M320 224l11.31-11.31a16 16 0 0111.32-4.69h14.86a64 64 0 0045.26-18.75L480 112M440 72l-80 80M200 368l-99.72 100.28a40 40 0 01-56.56 0h0a40 40 0 010-56.56L128 328" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"></path></svg>
+                <span>NutriScore ® <strong>92</strong></span>
+              </li>
+
+              <li>
+                <i class="bi bi-star"></i>
+                <span> <strong>4.8</strong> rating (441)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Diet List -->
+      <div class="col-lg-4 diet-column">
+        <h3 class="diet-title">Works with any diet:</h3>
+
+        <ul class="diet-list">
+          <li><i class="bi bi-check-lg"></i>Vegetarian</li>
+          <li><i class="bi bi-check-lg"></i>Vegan</li>
+          <li><i class="bi bi-check-lg"></i>Pescatarian</li>
+          <li><i class="bi bi-check-lg"></i>Gluten-free</li>
+          <li><i class="bi bi-check-lg"></i>Lactose-free</li>
+          <li><i class="bi bi-check-lg"></i>Keto</li>
+          <li><i class="bi bi-check-lg"></i>Paleo</li>
+          <li><i class="bi bi-check-lg"></i>Low FODMAP</li>
+          <li><i class="bi bi-check-lg"></i>Kid-friendly</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="#" class="see-recipes">See all recipes →</a>
+    </div>
+
+  </div>
+</section>
+<!-- /'/'/''/'/'/'/'/'/'//'/'/'/'/'/''/'/''/'/'/'/'/'/'//'/'/'''''''/'/''/'/'/'/'/'/''/'/'/'/''/'//'/'/'/'/''/''//''' -->
+<!-- /'/'/''/'/'/'/'/'/'//'/'/'/'/'/''/'/''/'/'/'/'/'/'//'/'/'''''''/'/''/'/'/'/'/'/''/'/'/'/''/'//'/'/'/'/''/''//''' -->
+<!-- /'/'/''/'/'/'/'/'/'//'/'/'/'/'/''/'/''/'/'/'/'/'/'//'/'/'''''''/'/''/'/'/'/'/'/''/'/'/'/''/'//'/'/'/'/''/''//''' -->
+<section class="testimonials-section py-5" style="background-color: #fff5f0;">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left: Testimonials -->
+      <div class="col-lg-6 col-12 mb-5 mb-lg-0">
+        
+        <div class="title mb-4">
+          <p class="text-warning fw-bold">TESTIMONIALS</p>
+          <h2 class="fs-1 fw-bold">
+            Once you try it, you can't go back
+          </h2>
+        </div>
+
+        <div class="row g-4 mt-4">
+
+          <div class="col-md-6 col-12">
+            <div class="p-3 h-100">
+              <img src="img/dave.jpg" class="rounded-circle mb-3" width="70" height="70" alt="">
+              <p>
+                Inexpensive, healthy and great-tasting meals, without even having to order manually! It feels truly magical.
+              </p>
+              <p class="fw-semibold mb-0">— Dave Bryson</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-12">
+            <div class="p-3 h-100">
+              <img src="img/ben.jpg" class="rounded-circle mb-3" width="70" height="70" alt="">
+              <p>
+                The AI algorithm is crazy good, it chooses the right meals for me every time. It's amazing not to worry about food anymore!
+              </p>
+              <p class="fw-semibold mb-0">— Ben Hadley</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-12">
+            <div class="p-3 h-100">
+              <img src="img/steve.jpg" class="rounded-circle mb-3" width="70" height="70" alt="">
+              <p>
+                Omnifood is a life saver! I just started a company, so there's no time for cooking.
+              </p>
+              <p class="fw-semibold mb-0">— Steve Miller</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-12">
+            <div class="p-3 h-100">
+              <img src="img/hannah.jpg" class="rounded-circle mb-3" width="70" height="70" alt="">
+              <p>
+                I got Omnifood for the whole family, and it frees up so much time!
+              </p>
+              <p class="fw-semibold mb-0">— Hannah Smith</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- Right: Gallery -->
+      <div class="col-lg-6 col-12">
+        <div class="row g-3">
+
+          <div class="col-4"><img src="img/gallery-1.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-2.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-3.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-4.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-5.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-6.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-7.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-8.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-9.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-10.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-11.jpg" class="img-fluid gallery-img" alt=""></div>
+          <div class="col-4"><img src="img/gallery-12.jpg" class="img-fluid gallery-img" alt=""></div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ////////////////////////////////////////////////////////////////////////////// -->
+
+
+<section class="Pricingss">
+<div class="container ">
+  <div class="title title2 mb-4">
+    <p class="text-warning fw-bold">Pricing</p>
+    <h2 class="fs-1 fw-bold title-testimonials">Eating well without breaking the bank</h2>
+  </div>
+
+<div class="container grid grid--2-cols margin-bottom-md">
+  <!-- Starter Plan -->
+  <div class="pricing-plan pricing-plan--starter">
+    <header class="plan-header">
+      <p class="plan-name">Starter</p>
+      <p class="plan-price"><span>$</span>399</p>
+      <p class="plan-text">per month. That's just $13 per meal!</p>
+    </header>
+    <ul class="list">
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon"></i>
+        <span>1 meal per day</span>
+      </li>
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon"></i>
+        <span>Order from 11am to 9pm</span>
+      </li>
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon"></i>
+        <span>Delivery is free</span>
+      </li>
+      <li class="list-item">
+        <i class="bi bi-x-lg list-icon"></i>
+      </li>
+    </ul>
+    <div class="plan-sing-up">
+      <a href="#" class="btn btn--full">Start eating well</a>
+    </div>
+  </div>
+
+  <!-- Complete Plan -->
+  <div class="pricing-plan pricing-plan--complete">
+    <div class="plan-header">
+      <p class="plan-name">Complete</p>
+      <p class="plan-price"><span>$</span>649</p>
+      <p class="plan-text">per month. That's just $11 per meal!</p>
+    </div>
+    <ul class="list">
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon"></i>
+        <span><strong>2 meals</strong> per day</span>
+      </li>
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon"></i>
+        <span>Order <strong>24/7</strong></span>
+      </li>
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon"></i>
+        <span>Delivery is free</span>
+      </li>
+      <li class="list-item">
+        <i class="bi bi-check-lg list-icon "></i>
+        <span>Get access to latest recipes</span>
+      </li>
+    </ul>
+    <div class="plan-sing-up">
+      <a href="#" class="btn btn--full">Start eating well</a>
+    </div>
+  </div>
+</div>
+<div class="Pricing-footer">
+<p>Prices include all applicable taxes. You can cancel at any time. Both plans include the following:</p>
+</div>
+</section>
+
+<!-- ////////////////////////////////////////////////////////////////// -->
+<section class="features-section py-5">
+  <div class="container">
+    <div class="row gy-5">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box text-center">
+          <div class="feature-icon-box mb-3">
+            <i class="bi bi-infinity fs-1 text-warning text-start"></i>
+          </div>
+          <h5 class="feature-title fw-bold text-start">Never cook again!</h5>
+          <p class="feature-text text-muted text-start">
+            Our subscriptions cover 365 days per year, even including major holidays.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box text-center">
+          <div class="feature-icon-box mb-3">
+            <i class="bi bi-apple fs-1 text-warning text-start"></i>
+          </div>
+          <h5 class="feature-title fw-bold text-start  text-start">Local and organic</h5>
+          <p class="feature-text text-muted text-start text-start">
+            Our cooks only use local, fresh, and organic products to prepare your meals.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box text-center">
+          <div class="feature-icon-box mb-3">
+            <i class="fa-brands fa-envira fs-1 text-warning text-start"></i>
+          </div>
+          <h5 class="feature-title fw-bold  text-start">No waste</h5>
+          <p class="feature-text text-muted text-start">
+            All our partners only use reusable containers to package all your meals.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box text-center">
+          <div class="feature-icon-box mb-3">
+            <i class="bi bi-pause fs-1 text-warning text-start"></i>
+          </div>
+          <h5 class="feature-title fw-bold  text-start">Pause anytime</h5>
+          <p class="feature-text text-muted text-start">
+            Going on vacation? Just pause your subscription, and we refund unused days.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////// -->
+
+
+
+<section class="cta-section py-5">
+  <div class="container">
+    <div class="cta-box row g-0 align-items-center">
+
+      <!-- Left Content -->
+      <div class="col-lg-7 p-5">
+        <h2 class="fw-bold mb-4">Get your first meal for free!</h2>
+        <p class="mb-4">Healthy, tasty and hassle-free meals are waiting for you. Start eating well today. You can cancel or pause anytime. And the first meal is on us!</p>
+
+        <form class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Full Name</label>
+            <input type="text" class="form-control custom-input" placeholder="John Smith">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Email address</label>
+            <input type="email" class="form-control custom-input" placeholder="me@example.com">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Where did you hear from us?</label>
+            <select class="form-select custom-input">
+              <option selected>Please choose one option:</option>
+              <option>Friends and family</option>
+              <option>YouTube</option>
+              <option>Podcast</option>
+              <option>Facebook ad</option>
+            </select>
+          </div>
+
+          <div class="col-md-6 d-flex align-items-end">
+            <button type="submit" class="btn btnn w-100 py-3">
+              Sign up now
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Right Image -->
+      <div class="col-lg-5">
+        <div class="cta-img-box"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+<footer class="footer">
+  <div class="container grid grid--footer">
+
+    <!-- Logo Column -->
+    <div class="logo-col">
+      <a href="#">
+        <img src="img/omnifood-logo.png" alt="Omnifood logo" width="150">
+      </a>
+
+      <ul class="social-links">
+        <li>
+          <a class="footer-link" href="#">
+            <i class="bi bi-instagram social-icon"></i>
+          </a>
+        </li>
+        <li>
+          <a class="footer-link" href="#">
+            <i class="bi bi-facebook social-icon"></i>
+          </a>
+        </li>
+        <li>
+          <a class="footer-link" href="#">
+            <i class="bi bi-twitter social-icon"></i>
+          </a>
+        </li>
+      </ul>
+
+      <p class="copyright">
+        Copyright © 2026 by Omnifood, Inc.<br>
+        All rights reserved.
+      </p>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <p class="footer-heading">Contact us</p>
+      <address class="contacts">
+        <p class="address">
+          623 Harrison St., 2nd Floor<br>
+          San Francisco, CA 94107
+        </p>
+        <p>
+          <a class="footer-link" href="tel:4152016370">415-201-6370</a><br>
+          <a class="footer-link" href="mailto:hello@omnifood.com">hello@omnifood.com</a>
+        </p>
+      </address>
+    </div>
+
+    <!-- Account -->
+    <div>
+      <p class="footer-heading">Account</p>
+      <ul class="footer-nav">
+        <li><a class="footer-link" href="#">Create account</a></li>
+        <li><a class="footer-link" href="#">Sign in</a></li>
+        <li><a class="footer-link" href="#">iOS app</a></li>
+        <li><a class="footer-link" href="#">Android app</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <p class="footer-heading">Company</p>
+      <ul class="footer-nav">
+        <li><a class="footer-link" href="#">About Omnifood</a></li>
+        <li><a class="footer-link" href="#">For Business</a></li>
+        <li><a class="footer-link" href="#">Cooking partners</a></li>
+        <li><a class="footer-link" href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <!-- Resources -->
+    <div>
+      <p class="footer-heading">Resources</p>
+      <ul class="footer-nav">
+        <li><a class="footer-link" href="#">Recipe directory</a></li>
+        <li><a class="footer-link" href="#">Help center</a></li>
+        <li><a class="footer-link" href="#">Privacy & terms</a></li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
