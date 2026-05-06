@@ -194,10 +194,10 @@ main{
   opacity: 0.1;
 }
 
-.app{
-  margin-top: 100px ;
-  flex-wrap: wrap;
-}
+/* .app{ */
+  /* margin-top: 100px ; */
+  /* flex-wrap: wrap; */
+/* }/ */
 
 .app .num{
   color: rgba(128, 128, 128, 0.366) !important;
@@ -758,13 +758,12 @@ input::placeholder{
   margin-top: auto;
 }
 
+/*  */
 /* Responsive */
-/* ================================================= */
-/* ================= RESPONSIVE FIX ================= */
-/* ================================================= */
+/*  */
 
 
-/* ================= TABLET ================= */
+/*  TABLET  */
 @media (max-width: 992px) {
 
   .hero-title {
@@ -820,18 +819,17 @@ input::placeholder{
   }
 
   /* Step 1 */
-  .app .col-md-6:nth-child(1) { order: 2; }  /* كلام 1 */
-  .app .col-md-6:nth-child(2) { order: 1; }  /* صورة 1 */
+  .app .col-md-6:nth-child(1) { order: 2; }  
+  .app .col-md-6:nth-child(2) { order: 1; } 
 
   /* Step 2 */
-  .app .col-md-6:nth-child(3) { order: 3; }  /* صورة 2 */
-  .app .col-md-6:nth-child(4) { order: 4; }  /* كلام 2 */
+  .app .col-md-6:nth-child(3) { order: 3; }
+  .app .col-md-6:nth-child(4) { order: 4; } 
 
   /* Step 3 */
-  .app .col-md-6:nth-child(5) { order: 6; }  /* كلام 3 */
-  .app .col-md-6:nth-child(6) { order: 5; }  /* صورة 3 */
+  .app .col-md-6:nth-child(5) { order: 6; }  
+  .app .col-md-6:nth-child(6) { order: 5; }  
 
-  /* تصغير الدايرة ورا الموبايل */
   .app .img-app::after {
     width: 220px;
     height: 220px;
@@ -899,7 +897,7 @@ input::placeholder{
   }
 
 
-  /* ---------- FOOTER (3 فوق و 2 تحت) ---------- */
+  /* ---------- FOOTER  ---------- */
 
   .grid--footer {
     display: grid;
